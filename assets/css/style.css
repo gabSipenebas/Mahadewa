@@ -1,0 +1,21 @@
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1; 
+}
+::-webkit-scrollbar-thumb {
+    background: #0f766e; 
+    border-radius: 4px;
+}
+#stat-slider::-webkit-scrollbar {
+    display: none;
+}
+#stat-slider {
+    scrollbar-width: none;
+}
