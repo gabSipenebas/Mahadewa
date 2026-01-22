@@ -221,20 +221,81 @@
         </div>
     </section>
 
-    <footer id="contact" class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
-        <div class="container mx-auto px-6 text-center">
-            <img src="assets/img/logo.png" alt="Logo" class="h-12 w-auto mx-auto mb-6 opacity-80 grayscale hover:grayscale-0 transition">
-            <p class="mb-8 text-sm max-w-md mx-auto">
-                Jl. Bekasi Timur Regency 5, Cluster Grevillea Blok G8 No. 01, Kota Bekasi.
+    <footer id="contact" class="bg-gray-900 text-gray-300 py-16 border-t border-gray-800">
+    <div class="container mx-auto px-6 grid gap-10 md:grid-cols-3">
+
+        <!-- COMPANY INFO -->
+        <div>
+            <img src="assets/img/logo.png" alt="Mahadewa Safety" class="h-12 mb-4 opacity-90">
+            <p class="text-sm leading-relaxed text-gray-400">
+                PT. Mahadewa Sinar Abadi merupakan lembaga pelatihan dan
+                consulting K3 bersertifikasi KEMNAKER & BNSP untuk mendukung
+                keselamatan dan produktivitas kerja.
             </p>
-            <div class="flex justify-center gap-6 mb-8">
-                <a href="#" class="text-2xl hover:text-white transition"><i class="fab fa-instagram"></i></a>
-                <a href="#" class="text-2xl hover:text-white transition"><i class="fab fa-facebook"></i></a>
-                <a href="#" class="text-2xl hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
-            </div>
-            <p class="text-xs text-gray-600">&copy; 2026 PT. Mahadewa Sinar Abadi. All Rights Reserved.</p>
         </div>
-    </footer>
+
+        <!-- CONTACT -->
+        <div>
+            <h4 class="text-lg font-bold text-white mb-4">Kontak Resmi</h4>
+
+            <ul class="space-y-4 text-sm">
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-phone text-yellow-500 mt-1"></i>
+                    <span>
+                        0878-8198-6231 <br>
+                        <span class="text-gray-400">(Asti Setianingsih)</span>
+                    </span>
+                </li>
+
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-phone text-yellow-500 mt-1"></i>
+                    <span>
+                        0852-8000-0742 <br>
+                        <span class="text-gray-400">(Admin)</span>
+                    </span>
+                </li>
+
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-envelope text-yellow-500 mt-1"></i>
+                    <span>
+                        mahadewasafety.msa@gmail.com <br>
+                    </span>
+                </li>
+
+                <li class="flex items-start gap-3">
+                    <i class="fas fa-globe text-yellow-500 mt-1"></i>
+                    <a href="https://www.mahadewasafety.com" target="_blank" class="hover:text-white transition">
+                        www.mahadewasafety.com
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- ADDRESS & SOCIAL -->
+        <div>
+            <h4 class="text-lg font-bold text-white mb-4">Alamat Kantor</h4>
+            <p class="text-sm text-gray-400 leading-relaxed">
+                Jl. Bekasi Timur Regency 5 <br>
+                Cluster Grevillea Blok G8 No. 01 <br>
+                Kota Bekasi, Jawa Barat
+            </p>
+
+            <div class="flex gap-5 mt-6 text-xl">
+                <a href="#" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-facebook"></i></a>
+                <a href="https://wa.me/6287881986231" class="hover:text-white transition">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="text-center text-xs text-gray-500 mt-12">
+        © 2026 PT. Mahadewa Sinar Abadi. All Rights Reserved.
+    </div>
+</footer>
+
     
     <div id="modal-kemnaker" class="service-modal fixed inset-0 z-[60] hidden flex items-center justify-center p-4">
         <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" onclick="toggleServiceModal('modal-kemnaker')"></div>
